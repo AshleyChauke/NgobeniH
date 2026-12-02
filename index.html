@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KOTA & CHIPS Mavambe</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#ff6600;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    font-size:1.2rem;
+    margin-top:10px;
+}
+
+section{
+    padding:30px;
+}
+
+h2{
+    text-align:center;
+    color:#ff6600;
+    margin-bottom:20px;
+}
+
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    width:320px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+    text-align:center;
+}
+
+.card p{
+    padding:0 10px 10px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.card button{
+    width:100%;
+    padding:12px;
+    background:green;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.card button:hover{
+    background:darkgreen;
+}
+
+.order-box{
+    background:white;
+    max-width:600px;
+    margin:auto;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.place-order{
+    background:#ff6600;
+    color:white;
+    border:none;
+    width:100%;
+    padding:15px;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.place-order:hover{
+    background:#e65c00;
+}
+
+#selectedItem{
+    color:green;
+    text-align:center;
+    margin-bottom:15px;
+}
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍔  KOTA & CHIPS BLOCK 9</h1>
+    <p>Fresh • Delicious • Affordable</p>
+</header>
+
+<!-- KOTA MENU -->
+
+<section>
+
+<h2>🍔 KOTA'S</h2>
+
+
+
+<div class="products">
+
+<div class="card">
+
+
+
+<h3>NGOBENI'S KOTA</h3>
+
+<h2>Select Your Kota Size & Price</h2>
+<img src="kota.jpg" alt="Kota" style="width:100%; border-radius:15px; margin-bottom:10px;">
+
+<button onclick="selectProduct('Kota - R17')">Kota - R17</button>
+<p>Atchar, Palony,Chips</p>
+
+<button onclick="selectProduct('Kota - R20')">Kota - R20</button>
+<p>Atchar,Palony,Chips,Vienna</p>
+<img src="koo1.jpg" alt="koo1" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<button onclick="selectProduct('Kota - R20')">Kota - R20</button>
+<p>Atchar,Palony,Chips,cheese</p>
+<button onclick="selectProduct('Kota - R22')">Kota - R22</button>
+<p>Atchar,Palony,chips,Egg</p>
+<button onclick="selectProduct('Kota - R25')">Kota - R25</button>
+<p>Atchar,Palony,chips,Russian</p>
+<img src="kota25.jpg"  alt="kota25" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<button onclick="selectProduct('Kota - R25')">Kota - R25</button>
+<p>Atchar,Palony,Chips,cheese,Vienna</p>
+<img src="looo.jpg"  alt="looo" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<button onclick="selectProduct('Kota - R30')">Kota - R30</button>
+<p>Atchar,Palony,chips,Russian,cheese</p>
+<button onclick="selectProduct('Kota - R30')">Kota - R30</button>
+<p>Atchar,Palony,chips,Russian,Egg</p>
+<button onclick="selectProduct('Kota - R30')">Kota - R30</button>
+<p>Atchar,Palony,chips,Russian,Vienna</p>
+<img src="aww.jpg"  alt="aww" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<button onclick="selectProduct('Kota - R35')">Kota - R35</button>
+<p>Atchar,Palony,chips,Russian,Vienna,cheese</p>
+<img src="koo35.jpg"  alt="koo35" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<button onclick="selectProduct('Kota - R35')">Kota - R35</button>
+<p>Atchar,Palony,chips,Russian,Vienna,Egg</p>
+<button onclick="selectProduct('Kota - R40')">Kota - R40</button>
+<p>Atchar,Palony,chips,Russian,Vienna,cheese,Egg</p>
+<img src="koo40.jpg"  alt="koo40" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<img src="zep.jpg" alt="zep" style="width:100%; border-radius:10px; margin-bottom:10px;">
+
+<button onclick="selectProduct('Kota - R150')">Kota - R150</button>
+<p>Full bread ,Atchar,French,chips,3*Russian ,3* Vienna, 3*Egg, 3* cheese</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CHIPS MENU -->
+
+<section>
+
+<h2>🍟 CHIPS MENU</h2>
+
+<div class="products">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500" alt="Small Chips">
+
+<h3>Small Chips</h3>
+
+<p>Price: R20</p>
+
+<button onclick="selectProduct('Small Chips - R20')">
+Select
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=500" alt="Medium Chips">
+
+<h3>Medium Chips</h3>
+
+<p>Price: R30</p>
+
+<button onclick="selectProduct('Medium Chips - R35')">
+Select
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?w=500" alt="Large Chips">
+
+<h3>Large Chips</h3>
+
+<p>Price: R40</p>
+
+<button onclick="selectProduct('Large Chips - R50')">
+Select
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ORDER FORM -->
+
+<section>
+
+<h2>📋 Place Your Order</h2>
+
+<div class="order-box">
+
+<h3 id="selectedItem">
+No Product Selected
+</h3>
+
+<input
+type="text"
+id="customerName"
+placeholder="Enter Your Name">
+
+<input
+type="text"
+id="location"
+placeholder="Enter Delivery Location">
+
+<button class="place-order" onclick="placeOrder()">
+📲 Order on WhatsApp
+</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>NGOBENI'S KOTA & CHIPS</h2>
+
+<p>📞 Call / WhatsApp: 071 843 3336</p>
+
+<p>Thank You For Your Support ❤️</p>
+
+<p>Powered by Ashley@2026</p>
+
+</footer>
+
+<script>
+
+// Store multiple selected products
+let selectedProducts = [];
+
+// Select Product
+function selectProduct(product) {
+
+    selectedProducts.push(product);
+
+    updateSelectedItems();
+
+    alert(product + " added successfully!");
+}
+
+// Update Display
+function updateSelectedItems() {
+
+    let display = document.getElementById("selectedItem");
+
+    if (selectedProducts.length === 0) {
+        display.innerHTML = "No Products Selected";
+        return;
+    }
+
+    let items = "";
+
+    for (let i = 0; i < selectedProducts.length; i++) {
+        items += (i + 1) + ". " + selectedProducts[i] + "<br>";
+    }
+
+    display.innerHTML =
+        "✅ Selected Items:<br><br>" + items;
+}
+
+// Remove Last Item
+function removeLastItem() {
+
+    if (selectedProducts.length > 0) {
+        selectedProducts.pop();
+    }
+
+    updateSelectedItems();
+}
+
+// Clear Order
+function clearOrder() {
+
+    selectedProducts = [];
+
+    updateSelectedItems();
+
+    document.getElementById("customerName").value = "";
+    document.getElementById("location").value = "";
+}
+
+// Place Order
+function placeOrder() {
+
+    let customer =
+        document.getElementById("customerName").value.trim();
+
+    let location =
+        document.getElementById("location").value.trim();
+
+    if (selectedProducts.length === 0) {
+        alert("Please select at least one product.");
+        return;
+    }
+
+    if (customer === "") {
+        alert("Please enter your name.");
+        return;
+    }
+
+    if (location === "") {
+        alert("Please enter your delivery location.");
+        return;
+    }
+
+    let ownerNumber = "27718433336";
+
+    let orderList = "";
+
+    for (let i = 0; i < selectedProducts.length; i++) {
+
+        orderList +=
+            (i + 1) +
+            ". " +
+            selectedProducts[i] +
+            "\n";
+
+    }
+
+    let message =
+        "🍔 NGOBENI'S KOTA & CHIPS ORDER\n\n" +
+        "Customer Name: " + customer + "\n\n" +
+        "Items Ordered:\n" +
+        orderList +
+        "\nDelivery Location: " +
+        location +
+        "\n\nPlease confirm my order.";
+
+    let whatsappLink =
+        "https://wa.me/" +
+        ownerNumber +
+        "?text=" +
+        encodeURIComponent(message);
+
+    window.open(whatsappLink, "_blank");
+}
+
+</script>
+
+</body>
+</html>
